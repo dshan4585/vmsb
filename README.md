@@ -1,5 +1,7 @@
 # Variational Mirrored Schrödinger Bridge 
 
+This repository contains code for TMLR 2026 accepted paper titled [Variational Online Mirror Descent for Robust Learning in Schrödinger Bridge](https://openreview.net/forum?id=g3SsM9FLpm).
+
 This code is the official implementation of Variational Mirrored Schrödinger Bridge (VMSB), which is based on Variational Online Mirror Descent (VOMD) technique for the Wasserstein-Fisher-Rao Geometry.
 
 Some of the code contains the exact reimplemntation of [LightSB](https://github.com/ngushchin/LightSB) PyTorch official repository.
