@@ -17,3 +17,17 @@ python vmsb_eot.py
 for remaining runs. The algorithms typically decised with the options ``--cfg.alg_name lsb``, ``--cfg.alg_name lsbm``, ``--cfg.alg_name md0``, and ``--cfg.alg_name md0_lsbm``, which means LightSB, LightSB-M, VMSB, and VMSB-M in the submission. Zeros in `md0` indicatess we are only using `x=0` for VOMD (B=1), and you _can_ set `--cfg.alg_name md` where B=`cfg.batch_size`. Other default configuration settings are stored in the `cfg/` directory.
 
 The `demo/` repository contains code for the toy 2D GMM experiment in the theoretical analysis (Section 4.2) with the complete plotting code.
+
+
+## Citation
+```
+@article{
+han2025variational,
+title={Variational Online Mirror Descent for Robust Learning in Schr\"odinger Bridge},
+author={Dong-Sig Han and Jaein Kim and HEE BIN YOO and Byoung-Tak Zhang},
+journal={Transactions on Machine Learning Research},
+issn={2835-8856},
+year={2025},
+url={https://openreview.net/forum?id=g3SsM9FLpm},
+}
+```
