@@ -24,7 +24,7 @@ The `demo/` repository contains code for the toy 2D GMM experiment in the theore
 @article{
 han2025variational,
 title={Variational Online Mirror Descent for Robust Learning in Schr\"odinger Bridge},
-author={Dong-Sig Han and Jaein Kim and HEE BIN YOO and Byoung-Tak Zhang},
+author={Dong-Sig Han and Jaein Kim and Hee Bin Yoo and Byoung-Tak Zhang},
 journal={Transactions on Machine Learning Research},
 issn={2835-8856},
 year={2025},
